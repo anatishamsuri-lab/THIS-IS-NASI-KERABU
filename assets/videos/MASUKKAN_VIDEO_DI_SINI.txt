@@ -1,0 +1,2 @@
+Letakkan fail video MP4 galeri di folder ini.
+Gunakan nama: galeri-01.mp4 hingga galeri-10.mp4

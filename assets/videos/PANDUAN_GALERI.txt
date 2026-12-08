@@ -1,0 +1,4 @@
+Masukkan 10 video landscape ke dalam folder ini dan namakan:
+galeri-01.mp4 hingga galeri-10.mp4
+
+Semua video akan dimainkan secara automatik, mute dan loop di bahagian Galeri website.
